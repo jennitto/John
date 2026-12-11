@@ -11,7 +11,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Trainer;Django+%7C+React+%7C+PostgreSQL;Building+Real+World+Projects;Build+%E2%80%A2+Learn+%E2%80%A2+Grow" />
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=jennitto&label=Profile%20Views&color=0e75b6&style=flat" />
 
@@ -94,6 +94,7 @@ Create, Read, Update and Delete operations using Django.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center">
 
@@ -118,13 +119,25 @@ Building REST APIs using Django REST Framework.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=jennitto&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" />
+<img
+width="48%"
+src="https://gitshine.com/api?username=jennitto&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10"
+alt="GitHub Stats"
+/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jennitto&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" />
+<img
+width="48%"
+src="https://gitshine.com/api/top-langs/?username=jennitto&layout=compact&theme=tokyonight&hide_border=true"
+alt="Top Languages"
+/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=jennitto&theme=tokyonight&hide_border=true&border_radius=10" />
+<img
+width="70%"
+src="https://streak-stats.demolab.com/?user=jennitto&theme=tokyonight&hide_border=true&border_radius=10"
+alt="GitHub Streak"
+/>
 
 </div>
 
