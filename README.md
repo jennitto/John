@@ -60,7 +60,7 @@ Git | GitHub | VS Code
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/jennitto
-- LinkedIn: Add your LinkedIn URL
+- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/johnjennitto07/)
 
 <div align="center">
 
